@@ -1,0 +1,20 @@
+{
+  "name": "viberadar-server",
+  "version": "1.0.0",
+  "description": "Records a 10s clip every minute and identifies it with Shazam",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1181.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jose": "^6.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "node-musickit-api": "^3.0.1",
+    "node-shazam": "^1.2.7"
+  }
+}
