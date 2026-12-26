@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Apple Auth Keys
+AuthKey_*.p8
+*.p12
+*.cer
+*.mobileprovision
+
+# recordings
+/recordings
+/__pycache__
+
+
