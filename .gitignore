@@ -49,5 +49,7 @@ AuthKey_*.p8
 # recordings
 /recordings
 /__pycache__
+/files
+
 
 
